@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Courses - MU Online</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('class.jpg') no-repeat center center/cover;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Center everything */
+        .center-box {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Glass Effect */
+        .glass-box {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 40px;
+            width: 90%;
+            max-width: 500px;
+            color: rgb(43, 40, 40);
+            text-align: center;
+
+            /* Glass border + shadow */
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+
+        input[type="date"] {
+            padding: 8px;
+            border-radius: 8px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back</a>
+            <span class="navbar-brand fw-bold">MU Online Learning Platform</span>
+        </div>
+    </nav>
+
+    <div class="center-box">
+        <div class="glass-box">
+
+            <h2 class="fw-bold text-warning mb-4">My Courses & Live Classes</h2>
+
+            <!-- Live Class -->
+            <div class="mb-3">
+                <i class="bi bi-broadcast fs-4"></i>
+                <p class="mt-2 mb-1">Live Class: WDT</p>
+                <p>⏰ 4:00 PM</p>
+            </div>
+
+            <!-- Date Picker -->
+            <div class="mt-3">
+                <label class="fw-bold">
+                    <i class="bi bi-calendar-event"></i> Select Date
+                </label>
+                <br><br>
+                <input type="date" class="form-control">
+            </div>
+
+            <p class="mt-4">
+                Enrolled: Computer Science Engineering - Cyber Security
+            </p>
+
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

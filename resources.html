@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Resources - MU Online</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('library2.jfif') no-repeat center center;
+            background-size: cover; /* Full screen */
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* Overlay for better text visibility (NOT blur) */
+        .overlay {
+            background: rgba(0,0,0,0.6);
+            min-height: 100vh;
+            padding-top: 40px;
+        }
+
+        /* Title Styling */
+        .main-title {
+            font-size: 60px;
+            font-weight: bold;
+            text-align: center;
+            color: #727ff2;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 40px;
+        }
+
+        /* Resource Cards */
+        .card-box {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card-box:hover {
+            transform: scale(1.05);
+            background: rgba(255,255,255,0.2);
+        }
+
+        .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+            color: #8d8ae6;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back</a>
+            <span class="navbar-brand fw-bold">MU Online Learning Platform</span>
+        </div>
+    </nav>
+
+    <div class="overlay">
+
+        <!-- Heading -->
+        <h1 class="main-title">Learning Resources</h1>
+        <p class="subtitle">
+            Explore high-quality study materials anytime, anywhere 🚀
+        </p>
+
+        <!-- Resource Cards -->
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-play-circle icon"></i>
+                        <h4>Video Lectures</h4>
+                        <p>Watch recorded and live sessions from expert faculty anytime.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-book icon"></i>
+                        <h4>E-Books</h4>
+                        <p>Access digital books and study materials for all courses.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-question-circle icon"></i>
+                        <h4>Quizzes</h4>
+                        <p>Test your knowledge with interactive quizzes and instant results.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-phone icon"></i>
+                        <h4>Mobile Learning</h4>
+                        <p>Study on the go with mobile-friendly platform support.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-cloud-download icon"></i>
+                        <h4>Download Notes</h4>
+                        <p>Download PDFs, assignments, and notes easily.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card-box">
+                        <i class="bi bi-globe icon"></i>
+                        <h4>24×7 Access</h4>
+                        <p>Learn anytime with unlimited access to resources.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - MU Online</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+    <style>
+        body { 
+            margin: 0;
+            padding: 0;
+            background:url(dashboard.jpg)no-repeat center center/cover;
+            color: white;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;  
+        }
+        .top-center {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;   /* pushes to top */
+    padding-top: 60px;        /* distance from top */
+    height: 100vh;
+        }
+        .glass-box {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+.glass-box:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+/* Highlight numbers */
+.highlight {
+    color: #777cf3;
+    font-weight: bold;
+}
+
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back to Main</a>
+            <span class="navbar-brand fw-bold">MU Online Learning Platform</span>
+        </div>
+    </nav>
+<div class="top-center">
+    <div class="text-center p-5 rounded-4 glass-box">
+
+        <h1 class="display-5 fw-bold mb-3 animate-text">
+            Welcome back, Anamika! 🎓
+        </h1>
+
+        <p class="fs-3 mt-3">
+            Your Progress: <strong class="highlight">87%</strong>
+        </p>
+
+        <p class="fs-4">
+            Learning Streak: <strong class="highlight">14 days 🔥</strong>
+        </p>
+
+    </div>
+</div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Marwadi University</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            background: #f8f9fa;
+            font-family: Arial, sans-serif;
+        }
+        
+        .hero {
+            background: url('about2.jpg') center/cover no-repeat;
+            height: 95vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            width: 100%;
+        }
+        
+        .welcome-text {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+        
+        .sub-text {
+            font-size: 1.5rem;
+            font-weight: 500;
+        }
+        
+        .info-bar {
+            background: #3f7beb;
+            color: white;
+            padding: 25px 0;
+        }
+        
+        .info-bar ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .info-bar li {
+            font-size: 1.35rem;
+            font-weight: 600;
+        }
+        
+        .info-bar li::before {
+            content: "• ";
+            color: #3d6aef;
+            font-size: 1.6rem;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back to Main</a>
+            <span class="navbar-brand fw-bold">Marwadi University</span>
+        </div>
+    </nav>
+
+    
+    <div class="hero">
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="welcome-text">Welcome to Marwadi University</h1>
+                <p class="sub-text">NAAC A++ Accredited University in Rajkot, Gujarat</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="info-bar">
+        <div class="container">
+            <ul>
+                <li>120+ PhD Faculty</li>
+                <li>100% Placement Support</li>
+                <li>Students from 54 Countries</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

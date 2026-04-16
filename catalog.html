@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Catalog - MU Online</title>
+
+    <!-- OFFLINE BOOTSTRAP -->
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            background: url('courses.png') no-repeat center center/cover;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+       
+
+        /* Center container */
+        .main-box {
+            position: relative;
+            z-index: 1;
+            height: calc(100vh - 56px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Glass effect box */
+        .glass-box {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 800px;
+            width: 90%;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+        }
+
+       
+
+        /* List styling */
+        .course-list li {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back to Main</a>
+            <span class="navbar-brand fw-bold">MU Online Learning Platform</span>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-box">
+
+        <div class="glass-box text-center">
+
+            <h1 class="display-5 fw-bold text-warning mb-3">Course Catalog</h1>
+
+            <p class="lead mb-4">
+                Explore our industry-oriented online programs designed to build your career.
+            </p>
+
+            <!-- POINTS -->
+            <ul class="list-unstyled course-list text-start">
+
+                <li> BBA – Business Administration & Management Skills</li>
+                <li> BCA – Programming, Web Development & IT Fundamentals</li>
+                <li> MBA – Marketing, Finance & HR Specializations</li>
+                <li> MCA – Advanced Software Development & AI</li>
+                <li> M.Sc – Data Science, Analytics & Research</li>
+
+                
+
+                <li> Flexible Learning Schedule (Self-paced)</li>
+                <li> 100% Online Classes & Live Sessions</li>
+                <li> Industry Certification & Placement Support</li>
+                <li> Expert Faculty & Real-world Projects</li>
+                <li> Access Anytime, Anywhere</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

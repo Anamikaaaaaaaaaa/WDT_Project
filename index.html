@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marwadi University</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            background: linear-gradient(135deg, #315f8d, #83abf5);
+            color: white;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), 
+                        url('MU-.webp') center/cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .main-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .panel-title {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: #384669;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            transition: all 0.3s ease;
+            border: none;
+            border-radius: 15px;
+            height: 100%;
+            font-size: 1.3rem;
+            font-weight: 500;
+        }
+
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 40px rgba(115, 154, 239, 0.5);
+        }
+
+        .static-card {
+            background-color: #64a7ea;
+        }
+
+        .online-card {
+            background-color: #5667ee;
+        }
+
+        .section-label {
+            font-size: 1.4rem;
+            color: #2d3034;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="index.html">
+                <i class="bi bi-mortarboard-fill me-2"></i> Marwadi University
+            </a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container main-container">
+            <div class="text-center mb-5">
+                <h1 class="display-2 fw-bold mb-3">Marwadi University</h1>
+                <p class="lead fs-3">Rajkot, Gujarat | NAAC A++ Accredited</p>
+            </div>
+
+            <div class="row justify-content-center g-5">
+
+                <!-- Static College Website -->
+                <div class="col-lg-5">
+                    <h2 class="panel-title text-center">College Website</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <a href="home.html" target="_blank" class="text-decoration-none">
+                                <div class="card static-card p-4 text-center text-white">
+                                    🏠 Homepage
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="about.html" target="_blank" class="text-decoration-none">
+                                <div class="card static-card p-4 text-center text-white">
+                                    ℹ️ About Us
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="programs.html" target="_blank" class="text-decoration-none">
+                                <div class="card static-card p-4 text-center text-white">
+                                    📚 Academic Programs
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="admissions.html" target="_blank" class="text-decoration-none">
+                                <div class="card static-card p-4 text-center text-white">
+                                    📝 Admissions
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="campus.html" target="_blank" class="text-decoration-none">
+                                <div class="card static-card p-4 text-center text-white">
+                                    🌳 Campus Life
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Online Learning Platform -->
+                <div class="col-lg-5">
+                    <h2 class="panel-title text-center">Online Learning Platform</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <a href="dashboard.html" target="_blank" class="text-decoration-none">
+                                <div class="card online-card p-4 text-center text-white">
+                                    📊 Student Dashboard
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="catalog.html" target="_blank" class="text-decoration-none">
+                                <div class="card online-card p-4 text-center text-white">
+                                    🔍 Course Catalog
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="mycourses.html" target="_blank" class="text-decoration-none">
+                                <div class="card online-card p-4 text-center text-white">
+                                    🎥 My Courses & Live Classes
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="resources.html" target="_blank" class="text-decoration-none">
+                                <div class="card online-card p-4 text-center text-white">
+                                    📖 Learning Resources
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col-12">
+                            <a href="community.html" target="_blank" class="text-decoration-none">
+                                <div class="card online-card p-4 text-center text-white">
+                                    👥 Community & Progress
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark py-4 text-center text-white-50">
+        <div class="container">
+            Made by Anamika • Morvi, Gujarat
+        </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

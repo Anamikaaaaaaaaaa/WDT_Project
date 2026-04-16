@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community - MU Online</title>
+
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('community.jpg') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            color: white;
+        }
+
+        /* Center content */
+        .center-box {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Glass Box Styling */
+        .glass-box {
+            text-align: center;
+            padding: 50px 40px;
+            border-radius: 20px;
+            background: rgba(24, 20, 20, 0.1);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 90%;
+            transition: 0.3s;
+        }
+
+        .glass-box:hover {
+            transform: scale(1.03);
+        }
+
+        /* Title */
+        .main-title {
+            font-size: 50px;
+            font-weight: bold;
+            color: #909da6;
+            text-shadow: 0 0 10px rgba(137, 162, 236, 0.7);
+            margin-bottom: 25px;
+        }
+
+        /* Online Users */
+        .online-count {
+            font-size: 28px;
+            margin-bottom: 15px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+       
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back</a>
+            <span class="navbar-brand fw-bold">MU Online Learning Platform</span>
+        </div>
+    </nav>
+
+    <div class="center-box">
+        <div class="glass-box">
+            <h1 class="main-title">
+                <i class="bi bi-people-fill"></i> Community & Progress
+            </h1>
+
+            <p class="online-count">
+                <i class="bi bi-wifi"></i> 120 students online now
+            </p>
+
+            <p class="subtitle">
+                Join the global learning community and track your progress
+            </p>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>

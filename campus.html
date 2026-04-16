@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life - Marwadi University</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="bootstrap-icons.min.css">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('campuslife.png') no-repeat center center/cover;
+            color: white;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+        
+        .overlay {
+            background: rgba(0, 0, 0, 0.55);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .content {
+            max-width: 900px;
+        }
+        
+        .page-title {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 25px;
+            color: #6481f2;
+        }
+        
+       .description {
+            font-size: 1.35rem;
+            line-height: 1.8;
+            text-align: left;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+        
+        .description ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .description li {
+            margin: 14px 0;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a href="index.html" class="btn btn-outline-light">← Back to Main</a>
+            <span class="navbar-brand fw-bold">Marwadi University</span>
+        </div>
+    </nav>
+
+    <!-- Full Screen Background with Centered Text -->
+    <div class="overlay">
+        <div class="content">
+            <h1 class="page-title">Campus Life</h1>
+            <div class="description">
+                
+                <ul>
+                    <li>The campus includes a large, well-stocked library with RFID technology, dedicated computer labs, and green spaces designed for study and relaxation.</li>
+                    <li>Students engage in various clubs and cultural events that promote innovation, creativity, and leadership.</li>
+                    <li>The university provides comprehensive on-campus hostel facilities with 24×7 security, including 1700+ CCTV cameras, a medical facility, and banking services.</li>
+                    <li>Residents can enjoy a jogging track around a serene lake, a gym, a large auditorium for events, and multiple on-campus cafeterias.</li>
+                    <li>Students from 54 countries make our campus truly global</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
