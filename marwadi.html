@@ -1,0 +1,247 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Marwadi University</title> 
+ 
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css"> 
+ 
+    <style> 
+        body { 
+            font-family: Arial, sans-serif; 
+            background-color: #f8f9fa; 
+        } 
+ 
+        .navbar { 
+            background: linear-gradient(to right, #dca5fc, #dc96f5); 
+        } 
+ 
+        
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('campus.png') center/cover no-repeat; 
+            height: 100vh; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: white; 
+        } 
+ 
+        .hero h1 { 
+font-size: 50px; 
+            font-weight: bold; 
+        } 
+ 
+        .section-title { 
+            text-align: center; 
+            margin: 60px 0 40px; 
+            font-weight: bold; 
+            color: #6786b4; 
+        } 
+ 
+         
+        .glass { 
+            background: rgba(255,255,255,0.8); 
+            border-radius: 15px; 
+            padding: 20px; 
+            backdrop-filter: blur(10px); 
+            transition: 0.3s; 
+        } 
+ 
+        .glass:hover { 
+            transform: translateY(-10px); 
+        } 
+ 
+         
+        .course-card { 
+            background: linear-gradient(to right, #c578e4, #c26ef7); 
+            border-radius: 15px; 
+            padding: 20px; 
+            text-align: center; 
+            font-weight: bold; 
+            color: white; 
+            transition: 0.3s; 
+        } 
+ 
+        .course-card:hover { 
+            transform: scale(1.05); 
+        }
+          .gallery .gallery-item { 
+            overflow: hidden; 
+            border-radius: 12px; 
+            box-shadow: 0 6px 20px rgba(0,0,0,0.12); 
+            transition: all 0.4s ease; 
+        } 
+ 
+        .gallery .gallery-item:hover { 
+            transform: translateY(-8px); 
+            box-shadow: 0 12px 35px rgba(0,0,0,0.18); 
+        } 
+ 
+        .gallery img { 
+            width: 100%; 
+            height: 500px;                 
+            object-fit: cover; 
+            object-position: center; 
+            transition: transform 0.5s ease; 
+        } 
+ 
+        .gallery img:hover { 
+            transform: scale(1.08); 
+        } 
+ 
+        .recruiter { 
+            background: linear-gradient(to right, #b776ec, #a662de); 
+            padding: 20px; 
+            border-radius: 10px; 
+            font-weight: bold; 
+            color: white; 
+            transition: 0.3s; 
+        } 
+ 
+        .recruiter:hover { 
+            transform: scale(1.05); 
+        }
+           .vision-box { 
+            background: linear-gradient(to right, #f38eee, #92598c); 
+            color: white; 
+            border-radius: 15px; 
+            padding: 20px; 
+            transition: 0.3s; 
+        } 
+ 
+        .mission-box { 
+            background: linear-gradient(to right, #824a91, #f792f7); 
+            color: white; 
+            border-radius: 15px; 
+            padding: 20px; 
+            transition: 0.3s; 
+        } 
+ 
+        .outcome-box { 
+            background: linear-gradient(to right, #6a5a91, #e9add8); 
+            color: white; 
+            border-radius: 15px; 
+            padding: 20px; 
+            transition: 0.3s; 
+        } 
+ 
+        .vision-box:hover, 
+        .mission-box:hover, 
+        .outcome-box:hover { 
+            transform: translateY(-10px) scale(1.03); 
+        } 
+ 
+         
+        footer { 
+            background: linear-gradient(to right, #9e68bf, #764ba2); 
+            color: white; 
+            padding: 30px 0; 
+            text-align: center; 
+            margin-top: 60px; 
+        } 
+    </style>
+    </head> 
+ 
+<body> 
+ 
+<nav class="navbar navbar-expand-lg navbar-dark"> 
+    <div class="container"> 
+        <a class="navbar-brand fw-bold" href="#">Marwadi University</a> 
+        <div class="collapse navbar-collapse" id="menu"> 
+            <ul class="navbar-nav ms-auto"> 
+                <li class="nav-item"><a class="nav-link" href="#vision">Vision</a></li> 
+                <li class="nav-item"><a class="nav-link" href="#mission">Mission</a></li> 
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li> 
+                <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li> 
+                <li class="nav-item"><a class="nav-link" href="#recruiters">Recruiters</a></li> 
+            </ul> 
+        </div> 
+    </div> 
+</nav> 
+ 
+<div class="hero"> 
+    <div class="container"> 
+        <h1>Welcome to Marwadi University 🎓</h1> 
+        <p class="lead">Building Bright Futures 🚀</p> 
+        <a href="#courses" class="btn btn-warning btn-lg">Explore Courses</a> 
+    </div> 
+</div> 
+ 
+<div class="container"> 
+    <h3 class="section-title">Vision & Mission</h3> 
+    <div class="row"> 
+        <div class="col-md-6"> 
+            <div class="vision-box"> 
+                <h5>Vision</h5> 
+                <p>To be a global center of excellence in education, innovation and research.</p> 
+            </div> 
+        </div> 
+        <div class="col-md-6"> 
+            <div class="mission-box"> 
+
+                  <h5>Mission</h5> 
+                <ul> 
+                    <li>Deliver quality education</li> 
+                    <li>Promote innovation</li> 
+                    <li>Develop leadership skills</li> 
+                </ul> 
+            </div> 
+        </div> 
+    </div> 
+</div> 
+ 
+<div class="container"> 
+    <h3 class="section-title">Program Outcomes</h3> 
+    <div class="row text-center"> 
+        <div class="col-md-4"><div class="outcome-box">Problem Solving</div></div> 
+        <div class="col-md-4"><div class="outcome-box">Technical Skills</div></div> 
+        <div class="col-md-4"><div class="outcome-box">Communication</div></div> 
+    </div> 
+</div> 
+ 
+<div class="container" id="courses"> 
+    <h3 class="section-title">Courses Offered</h3> 
+    <div class="row"> 
+        <div class="col-md-3"><div class="course-card">BCA</div></div> 
+        <div class="col-md-3"><div class="course-card">B.Tech</div></div> 
+        <div class="col-md-3"><div class="course-card">MBA</div></div> 
+        <div class="col-md-3"><div class="course-card">BBA</div></div> 
+    </div> 
+</div> 
+ 
+<div class="container" id="gallery"> 
+    <h3 class="section-title">Event Gallery</h3> 
+    <div class="row gallery g-4"> 
+        <div class="col-md-4 gallery-item"> 
+            <img src="event1.jpg" alt="Convocation Ceremony"> 
+        </div> 
+        <div class="col-md-4 gallery-item"> 
+            <img src="event2.jpg" alt="Campus Event"> 
+        </div> 
+
+         <div class="col-md-4 gallery-item"> 
+            <img src="event3.png" alt="Cultural/Program Event"> 
+        </div> 
+    </div> 
+</div> 
+ 
+<div class="container" id="recruiters"> 
+    <h3 class="section-title">Top Recruiters</h3> 
+    <div class="row text-center"> 
+        <div class="col-md-3"><div class="recruiter">TCS</div></div> 
+        <div class="col-md-3"><div class="recruiter">Infosys</div></div> 
+        <div class="col-md-3"><div class="recruiter">Wipro</div></div> 
+        <div class="col-md-3"><div class="recruiter">Accenture</div></div> 
+    </div> 
+</div> 
+ 
+<footer> 
+    <p>© 2026 Marwadi University | Rajkot, Gujarat</p> 
+</footer> 
+ 
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script> 
+</body> 
+</html>

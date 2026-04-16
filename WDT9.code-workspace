@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../../Downloads/bootstrap-5.0.2-dist"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "WDT9"
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": []
+	}
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>WebPage Using Bootstrap Carousel</title> 
+<link rel="stylesheet" href="css/bootstrap.min.css"> 
+<style> 
+.card { 
+height: 100%; 
+} 
+.card img { 
+height: 200px; 
+object-fit: cover; 
+} 
+.carousel-control-prev-icon, 
+.carousel-control-next-icon { 
+background-color: rgb(213, 127, 141); 
+border-radius: 50%; 
+} 
+</style> 
+</head> 
+<body> 
+<div class="container mt-4"> 
+<h3>Carousel Cards Title</h3> 
+<div id="demo" class="carousel slide w-100" data-bs-ride="carousel"> 
+<div class="carousel-inner"> 
+<div class="carousel-item active"> 
+<div class="row"> 
+<div class="col-md-4"> 
+    <div class="card"> 
+<img src="MountEverest.webp" class="card-img-top"> 
+<div class="card-body"> 
+<h5>Mount Everest</h5> 
+<p>Mount Everest is Earth's highest mountain above sea level, reaching a summit elevation of 8,848.86 meters 
+(29,031.7 feet). Located in the Himalayas on the border between Nepal and China (Tibet).The first successful 
+ascent was by Sir Edmund Hillary and Tenzing Norgay in 1953.</p> 
+</div> 
+</div> 
+</div> 
+<div class="col-md-4"> 
+<div class="card"> 
+<img src="k2.jpg" class="card-img-top"> 
+<div class="card-body"> 
+<h5>K2</h5> 
+<p>K2, located on the China-Pakistan border in the Karakoram Range, is the world's second-highest 
+mountain at 8,611 meters (28,251 feet). Known as the "Savage Mountain".  First summited on July 31, 
+1954, by an Italian expedition led by Ardito Desio, with Lino Lacedelli and Achille Compagnoni 
+reaching the top.</p> 
+</div> 
+</div> 
+</div> 
+<div class="col-md-4"> 
+<div class="card"> 
+<img src="kanchenjunga.webp" 
+class="card-img-top"> 
+<div class="card-body"> 
+<h5>Kanchenjunga</h5> 
+<p>Kanchenjunga is the world's third-highest mountain, rising 8,586 meters (28,169 feet) in the eastern 
+Himalayas on the border between Nepal and Sikkim, India. It is a highly dangerous, technically 
+challenging peak known as the "Five Treasures of Snow". It is the highest peak in India and the second
+highest in Nepal.</p> 
+</div> 
+</div> 
+</div> 
+<div class="col-md-4">
+    <div class="card"> 
+<img src="lhotse.jfif" 
+class="card-img-top"> 
+<div class="card-body"> 
+<h5>Lhotse</h5> 
+<p>Lhotse is the world's 4th highest mountain at 8,516 meters (27,940 ft), located in the Himalayas on 
+the border of Nepal and Tibet. Connected directly to Mount Everest via the South Col, it is known as 
+the "south peak" in Tibetan and is famously, yet inaccurately, considered part of the Everest massif. 
+First climbed on May 18, 1956, by Swiss climbers Fritz Luchsinger and Ernst Reiss.</p> 
+</div> 
+</div> 
+</div> 
+<div class="col-md-4"> 
+<div class="card"> 
+<img src="makalu.jfif" 
+class="card-img-top"> 
+<div class="card-body"> 
+<h5>Makalu</h5> 
+<p>Makalu is the world's 5th highest mountain at 8,485 meters (27,838 ft), located in the Mahalangur 
+Himalayas just 20 km southeast of Mount Everest on the Nepal-China border. Known for its isolated, 
+four-sided pyramid shape, it is considered one of the most technical and difficult 8,000-meter peaks to 
+climb, first summited in 1955.May 15, 1955, by French climbers Lionel Terray and Jean Couzy.</p> 
+</div> 
+</div> 
+</div> 
+</div> 
+</div> 
+<button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev"> 
+<span class="carousel-control-prev-icon"></span> 
+</button> 
+<button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next"> 
+<span class="carousel-control-next-icon"></span> 
+</button> 
+</div> 
+</div> 
+<script src="js/bootstrap.bundle.min.js"></script> 
+</body> 
+</html>
